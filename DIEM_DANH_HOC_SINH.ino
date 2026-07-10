@@ -4,7 +4,7 @@
 #define RST_PIN 17
 MFRC522 rfid(SS_PIN, RST_PIN);
 String uidString;
-
+int a = 100 
 #include "WiFi.h"
 #include <HTTPClient.h>
 const char* ssid = "DTM E-SMART";  //--> Your wifi name
